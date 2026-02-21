@@ -62,7 +62,7 @@ export default function MenuSection() {
                     <span className="text-accent font-black uppercase tracking-[0.5em] text-[10px] mb-6 block opacity-80">
                         The Collection
                     </span>
-                    <h2 className="text-5xl md:text-8xl font-black text-white mb-10 tracking-tighter leading-none uppercase">
+                    <h2 className="text-4xl md:text-8xl font-black text-white mb-10 tracking-tighter leading-none uppercase">
                         CURATED <br /> <span className="gold-text">MENU</span>
                     </h2>
 
@@ -84,7 +84,7 @@ export default function MenuSection() {
                 </div>
 
                 {/* Menu Grid */}
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div className="grid grid-cols-2 md:grid-cols-2 gap-4 md:gap-8">
                     <AnimatePresence mode="wait">
                         {filteredItems.map((item, index) => (
                             <motion.div
@@ -93,9 +93,9 @@ export default function MenuSection() {
                                 animate={{ opacity: 1, y: 0 }}
                                 exit={{ opacity: 0, scale: 0.95 }}
                                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                                className="glass-premium p-6 rounded-[2.5rem] border-white/5 group hover:border-accent/30 transition-all duration-700 flex flex-col sm:flex-row gap-6 items-center"
+                                className="glass-premium p-3 sm:p-6 rounded-[1.5rem] sm:rounded-[2.5rem] border-white/5 group hover:border-accent/30 transition-all duration-700 flex flex-col gap-3 sm:gap-6 items-center"
                             >
-                                <div className="w-full sm:w-32 h-32 rounded-3xl overflow-hidden flex-shrink-0">
+                                <div className="w-full sm:w-32 h-32 sm:h-32 rounded-xl sm:rounded-3xl overflow-hidden flex-shrink-0">
                                     <img
                                         src={item.image}
                                         alt={item.name}
@@ -103,12 +103,12 @@ export default function MenuSection() {
                                     />
                                 </div>
                                 <div className="flex-grow text-center sm:text-left">
-                                    <div className="flex flex-col sm:flex-row justify-between items-center sm:items-start mb-2">
-                                        <h4 className="text-white font-black tracking-tight text-xl uppercase group-hover:gold-text transition-colors">
+                                    <div className="flex flex-col sm:flex-row justify-between items-center sm:items-start mb-1 sm:mb-2">
+                                        <h4 className="text-white font-black tracking-tight text-[11px] sm:text-xl uppercase group-hover:gold-text transition-colors leading-tight">
                                             {item.name}
                                         </h4>
                                     </div>
-                                    <p className="text-gray-500 text-sm font-light leading-relaxed">
+                                    <p className="text-gray-500 text-[9px] sm:text-sm font-light leading-relaxed line-clamp-2 sm:line-clamp-none">
                                         {item.description}
                                     </p>
                                 </div>

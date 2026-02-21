@@ -39,7 +39,7 @@ export default function LiveEvents() {
                         <span className="text-accent font-black uppercase tracking-[0.4em] text-[10px] mb-4 block opacity-80">
                             Don't Miss Out
                         </span>
-                        <h2 className="text-5xl md:text-7xl font-black text-white tracking-tighter uppercase leading-none">
+                        <h2 className="text-4xl md:text-7xl font-black text-white tracking-tighter uppercase leading-none">
                             UPCOMING <br /> <span className="gold-text">LIVE MUSIC</span>
                         </h2>
                     </div>
@@ -53,14 +53,14 @@ export default function LiveEvents() {
                     </a>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-8">
                     {EVENTS.map((event, index) => (
                         <motion.div
                             key={index}
                             initial={{ opacity: 0, y: 30 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.8, delay: index * 0.2 }}
-                            className="group relative rounded-[3rem] overflow-hidden glass-premium border-white/5"
+                            className="group relative rounded-[1.5rem] md:rounded-[3rem] overflow-hidden glass-premium border-white/5 shadow-xl"
                         >
                             {/* Visual Header */}
                             <div className="relative aspect-[4/3] overflow-hidden">
@@ -78,28 +78,28 @@ export default function LiveEvents() {
                             </div>
 
                             {/* Content */}
-                            <div className="p-10 space-y-6">
+                            <div className="p-4 md:p-10 space-y-4 md:space-y-6">
                                 <div>
-                                    <h3 className="text-2xl font-black text-white mb-2 tracking-tight group-hover:text-accent transition-colors">
+                                    <h3 className="text-base md:text-2xl font-black text-white mb-1 md:mb-2 tracking-tight group-hover:text-accent transition-colors leading-tight">
                                         {event.title}
                                     </h3>
-                                    <div className="flex items-center gap-2 text-accent/60 font-medium text-xs tracking-wider">
-                                        <Music className="w-3 h-3" />
-                                        {event.band} • {event.time}
+                                    <div className="flex items-center gap-1 md:gap-2 text-accent/60 font-medium text-[8px] md:text-xs tracking-wider">
+                                        <Music className="w-2 h-2 md:w-3 md:h-3" />
+                                        {event.band}
                                     </div>
                                 </div>
 
-                                <p className="text-gray-400 text-sm font-light leading-relaxed line-clamp-2">
+                                <p className="text-gray-400 text-[10px] md:text-sm font-light leading-relaxed line-clamp-2">
                                     {event.description}
                                 </p>
 
-                                <div className="pt-4">
+                                <div className="pt-2 md:pt-4">
                                     <a
                                         href="#contact"
-                                        className="w-full flex items-center justify-center gap-3 bg-white/5 hover:bg-accent text-white hover:text-black py-5 rounded-2xl transition-all duration-500 font-black text-[10px] uppercase tracking-[0.2em] group/btn"
+                                        className="w-full flex items-center justify-center gap-2 bg-white/5 hover:bg-accent text-white hover:text-black py-4 md:py-5 rounded-xl md:rounded-2xl transition-all duration-500 font-black text-[8px] md:text-[10px] uppercase tracking-[0.1em] md:tracking-[0.2em] group/btn min-h-[48px] md:min-h-[64px]"
                                     >
-                                        Book Your Table Now
-                                        <ArrowRight className="w-4 h-4 transition-transform group-hover/btn:translate-x-1" />
+                                        Book Now
+                                        <ArrowRight className="w-3 h-3 md:w-4 md:h-4 transition-transform group-hover/btn:translate-x-1" />
                                     </a>
                                 </div>
                             </div>

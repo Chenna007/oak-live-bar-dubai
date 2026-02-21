@@ -81,7 +81,7 @@ export default function Navbar() {
                                     href="#contact"
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="bg-accent text-black px-5 py-4 rounded-full text-center font-black tracking-[0.2em] text-[10px] uppercase"
+                                    className="bg-accent text-black px-6 py-5 rounded-full text-center font-black tracking-[0.2em] text-[10px] uppercase mt-4"
                                     onClick={() => setIsMenuOpen(false)}
                                 >
                                     Reserve Now

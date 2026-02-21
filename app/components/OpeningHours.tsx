@@ -50,14 +50,14 @@ export default function OpeningHours() {
                     </h2>
                 </div>
 
-                <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 mb-32">
+                <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 md:gap-12 mb-32">
                     {SPECIALS.map((special, index) => (
                         <motion.div
                             key={special.title}
                             initial={{ opacity: 0, y: 30 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.8, delay: index * 0.2 }}
-                            className="group relative h-[500px] rounded-[3rem] overflow-hidden border border-white/5 shadow-2xl"
+                            className="group relative min-h-[280px] md:min-h-[480px] lg:h-[500px] rounded-[1.5rem] md:rounded-[3rem] overflow-hidden border border-white/5 shadow-2xl"
                         >
                             {/* Background Image */}
                             <img
@@ -68,13 +68,13 @@ export default function OpeningHours() {
                             <div className="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-transparent"></div>
 
                             {/* Content */}
-                            <div className="absolute inset-0 p-10 flex flex-col justify-end">
-                                <div className="mb-6 w-14 h-14 rounded-2xl bg-accent flex items-center justify-center text-black shadow-2xl shadow-accent/50 group-hover:scale-110 transition-transform duration-500">
-                                    <special.icon className="w-6 h-6" />
+                            <div className="absolute inset-0 p-4 md:p-10 flex flex-col justify-end">
+                                <div className="mb-3 md:mb-6 w-8 h-8 md:w-14 md:h-14 rounded-lg md:rounded-2xl bg-accent flex items-center justify-center text-black shadow-2xl shadow-accent/50 group-hover:scale-110 transition-transform duration-500">
+                                    <special.icon className="w-4 h-4 md:w-6 md:h-6" />
                                 </div>
-                                <h3 className="text-3xl font-black text-white mb-2 tracking-tighter uppercase">{special.title}</h3>
-                                <p className="text-accent text-sm font-black tracking-widest mb-4">{special.time}</p>
-                                <p className="text-gray-400 text-sm font-light leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                <h3 className="text-sm md:text-3xl font-black text-white mb-1 md:mb-2 tracking-tighter uppercase">{special.title}</h3>
+                                <p className="text-accent text-[8px] md:text-sm font-black tracking-widest mb-1 md:mb-4">{special.time}</p>
+                                <p className="text-gray-400 text-[10px] md:text-sm font-light leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-500 line-clamp-2 md:line-clamp-none">
                                     {special.description}
                                 </p>
                             </div>
@@ -96,21 +96,21 @@ export default function OpeningHours() {
                             initial={{ opacity: 0, scale: 0.95 }}
                             whileInView={{ opacity: 1, scale: 1 }}
                             transition={{ duration: 0.8 }}
-                            className="glass-premium p-10 md:p-16 rounded-[4rem] border-white/5 shadow-2xl relative overflow-hidden"
+                            className="glass-premium p-6 md:p-16 rounded-[2rem] md:rounded-[4rem] border-white/5 shadow-2xl relative overflow-hidden"
                         >
-                            <div className="space-y-6 relative z-10">
+                            <div className="grid grid-cols-2 md:grid-cols-1 gap-x-6 gap-y-2 relative z-10">
                                 {HOURS.map((item, index) => (
                                     <div
                                         key={item.day}
-                                        className="flex justify-between items-center py-5 border-b border-white/5 last:border-0 group transition-all duration-300 hover:px-2"
+                                        className="flex flex-col justify-center py-4 border-b border-white/5 last:border-0 md:last:border-b md:flex-row md:justify-between md:items-center md:py-5 group transition-all duration-300"
                                     >
-                                        <div className="flex items-center gap-4">
-                                            <item.icon className="w-4 h-4 text-accent/40 group-hover:text-accent transition-colors" />
-                                            <span className="text-white/40 text-[10px] font-black tracking-[0.4em] uppercase group-hover:text-accent transition-colors">
+                                        <div className="flex items-center gap-2 md:gap-4 mb-1 md:mb-0">
+                                            <item.icon className="w-3 h-3 md:w-4 md:h-4 text-accent/40 group-hover:text-accent transition-colors" />
+                                            <span className="text-white/40 text-[8px] md:text-[10px] font-black tracking-[0.2em] md:tracking-[0.4em] uppercase group-hover:text-accent transition-colors">
                                                 {item.day}
                                             </span>
                                         </div>
-                                        <span className="text-white text-sm font-bold tracking-widest group-hover:gold-text">
+                                        <span className="text-white text-[10px] md:text-sm font-bold tracking-tight md:tracking-widest group-hover:gold-text">
                                             {item.time}
                                         </span>
                                     </div>

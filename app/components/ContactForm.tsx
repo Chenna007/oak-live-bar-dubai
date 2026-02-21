@@ -50,7 +50,7 @@ export default function ContactForm() {
 
     if (isSubmitted) {
         return (
-            <section id="contact" className="py-32 bg-background relative overflow-hidden">
+            <section id="contact" className="py-20 md:py-32 bg-background relative overflow-hidden">
                 <div className="max-w-3xl mx-auto px-6 text-center">
                     <motion.div
                         initial={{ opacity: 0, scale: 0.9 }}
@@ -94,7 +94,7 @@ export default function ContactForm() {
                         <span className="text-accent font-black uppercase tracking-[0.5em] text-[10px] mb-6 block opacity-80">
                             Concierge & Reservations
                         </span>
-                        <h2 className="text-5xl md:text-8xl font-black text-white mb-10 tracking-tighter leading-none">
+                        <h2 className="text-4xl md:text-8xl font-black text-white mb-6 md:mb-10 tracking-tighter leading-none">
                             SECURE YOUR <br /> <span className="gold-text">EXPERIENCE</span>
                         </h2>
                         <p className="text-gray-500 text-lg leading-relaxed max-w-md font-light">
@@ -130,7 +130,7 @@ export default function ContactForm() {
                     initial={{ opacity: 0, scale: 0.95 }}
                     whileInView={{ opacity: 1, scale: 1 }}
                     transition={{ duration: 0.8 }}
-                    className="glass-premium p-10 md:p-20 rounded-[4rem] shadow-2xl relative border-white/5"
+                    className="glass-premium p-8 md:p-20 rounded-[2.5rem] md:rounded-[4rem] shadow-2xl relative border-white/5"
                 >
                     <form onSubmit={handleSubmit} className="space-y-10">
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
@@ -139,7 +139,7 @@ export default function ContactForm() {
                                 <input
                                     type="text"
                                     required
-                                    className="w-full bg-transparent border-b border-white/20 py-5 text-white focus:border-accent outline-none transition-all placeholder:text-white/10 text-lg font-light tracking-tight"
+                                    className="w-full bg-transparent border-b border-white/20 py-4 md:py-6 text-white focus:border-accent outline-none transition-all placeholder:text-white/10 text-lg md:text-xl font-light tracking-tight"
                                     placeholder="Enter your name"
                                     value={formData.name}
                                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
@@ -150,7 +150,7 @@ export default function ContactForm() {
                                 <input
                                     type="tel"
                                     required
-                                    className="w-full bg-transparent border-b border-white/20 py-5 text-white focus:border-accent outline-none transition-all placeholder:text-white/10 text-lg font-light tracking-tight"
+                                    className="w-full bg-transparent border-b border-white/20 py-4 md:py-6 text-white focus:border-accent outline-none transition-all placeholder:text-white/10 text-lg md:text-xl font-light tracking-tight"
                                     placeholder="+971..."
                                     value={formData.phone}
                                     onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
@@ -216,7 +216,7 @@ export default function ContactForm() {
                         <div className="pt-6 space-y-6">
                             <button
                                 type="submit"
-                                className="w-full bg-accent hover:bg-white text-black font-black py-7 rounded-[2rem] transition-all duration-500 shadow-2xl shadow-accent/20 tracking-[0.4em] active:scale-[0.98] text-[11px] uppercase group flex items-center justify-center gap-3"
+                                className="w-full bg-accent hover:bg-white text-black font-black py-8 md:py-7 rounded-[2rem] transition-all duration-500 shadow-2xl shadow-accent/20 tracking-[0.4em] active:scale-[0.98] text-[11px] uppercase group flex items-center justify-center gap-3 min-h-[72px]"
                             >
                                 Confirm Private Booking
                                 <ExternalLink className="w-4 h-4 transition-transform group-hover:translate-x-1" />

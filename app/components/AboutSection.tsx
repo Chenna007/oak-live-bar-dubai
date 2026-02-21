@@ -20,7 +20,7 @@ export default function AboutSection() {
                     transition={{ duration: 1 }}
                     className="relative"
                 >
-                    <div className="relative aspect-[4/5] rounded-[3rem] overflow-hidden">
+                    <div className="relative aspect-[4/5] rounded-[2.5rem] md:rounded-[3rem] overflow-hidden shadow-2xl">
                         <img
                             src="https://images.unsplash.com/photo-1544148103-0773bf10d330?q=80&w=2070&auto=format&fit=crop"
                             alt="Luxury Atmosphere"
@@ -47,7 +47,7 @@ export default function AboutSection() {
                         <span className="text-accent font-medium uppercase tracking-[0.4em] text-xs mb-4 block">
                             Who We Are
                         </span>
-                        <h2 className="text-5xl md:text-7xl font-black text-white mb-8 tracking-tighter">
+                        <h2 className="text-[3.5rem] md:text-7xl font-black text-white mb-8 tracking-tighter leading-[0.95] md:leading-none">
                             LIVE. LOUD. <br /> <span className="gold-text">OAK BAR</span>
                         </h2>
                         <p className="text-gray-500 text-lg leading-relaxed font-light mb-8">
@@ -105,20 +105,20 @@ export default function AboutSection() {
                     <h3 className="text-4xl font-black text-white tracking-tighter">OUR <span className="gold-text">FACILITIES</span></h3>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-12">
                     {FACILITIES.map((facility, index) => (
                         <motion.div
                             key={facility.name}
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.5, delay: index * 0.2 }}
-                            className="glass-premium p-10 rounded-[2.5rem] text-center group hover:border-accent/30 transition-all duration-500 shadow-2xl"
+                            className="glass-premium p-6 md:p-10 rounded-[2rem] md:rounded-[2.5rem] text-center group hover:border-accent/30 transition-all duration-500 shadow-xl"
                         >
-                            <div className="w-16 h-16 bg-accent/10 rounded-2xl flex items-center justify-center mx-auto mb-8 text-accent group-hover:bg-accent group-hover:text-black transition-all duration-500">
-                                <facility.icon className="w-8 h-8" />
+                            <div className="w-12 h-12 md:w-16 md:h-16 bg-accent/10 rounded-xl md:rounded-2xl flex items-center justify-center mx-auto mb-4 md:mb-8 text-accent group-hover:bg-accent group-hover:text-black transition-all duration-500">
+                                <facility.icon className="w-6 h-6 md:w-8 md:h-8" />
                             </div>
-                            <h4 className="text-white font-black tracking-widest text-xs uppercase mb-4">{facility.name}</h4>
-                            <p className="text-gray-500 text-sm font-light leading-relaxed">{facility.description}</p>
+                            <h4 className="text-white font-black tracking-widest text-[9px] md:text-xs uppercase mb-2 md:mb-4">{facility.name}</h4>
+                            <p className="text-gray-500 text-[11px] md:text-sm font-light leading-relaxed line-clamp-2 md:line-clamp-none">{facility.description}</p>
                         </motion.div>
                     ))}
                 </div>

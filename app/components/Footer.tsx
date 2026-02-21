@@ -69,13 +69,13 @@ export default function Footer() {
                 </div>
 
                 {/* Bottom Bar */}
-                <div className="border-t border-white/5 pt-10 flex flex-col md:row-reverse md:flex-row justify-between items-center gap-6">
-                    <p className="text-[10px] font-black text-gray-600 uppercase tracking-[0.4em]">
+                <div className="border-t border-white/5 pt-10 flex flex-col md:flex-row justify-between items-center gap-8">
+                    <p className="text-[9px] md:text-[10px] font-black text-gray-600 uppercase tracking-[0.4em] text-center md:text-left">
                         © {currentYear} OAK LIVE BAR. ALL RIGHTS RESERVED.
                     </p>
-                    <div className="flex gap-8">
-                        <a href="#" className="text-[10px] font-black text-gray-600 hover:text-white transition-colors uppercase tracking-[0.4em]">Privacy Policy</a>
-                        <a href="#" className="text-[10px] font-black text-gray-600 hover:text-white transition-colors uppercase tracking-[0.4em]">Terms of Service</a>
+                    <div className="flex flex-wrap justify-center gap-6 md:gap-8">
+                        <a href="#" className="text-[9px] md:text-[10px] font-black text-gray-600 hover:text-white transition-colors uppercase tracking-[0.4em]">Privacy</a>
+                        <a href="#" className="text-[9px] md:text-[10px] font-black text-gray-600 hover:text-white transition-colors uppercase tracking-[0.4em]">Terms</a>
                     </div>
                 </div>
             </div>

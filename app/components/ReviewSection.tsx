@@ -113,13 +113,13 @@ const REVIEWS = [
 
 export default function ReviewSection() {
     return (
-        <section className="py-32 bg-background relative overflow-hidden">
+        <section className="py-20 md:py-32 bg-background relative overflow-hidden">
             <div className="max-w-7xl mx-auto px-6 mb-20">
                 <div className="text-center">
                     <span className="text-accent font-medium uppercase tracking-[0.4em] text-xs mb-4 block">
                         The Word On The Street
                     </span>
-                    <h2 className="text-5xl md:text-6xl font-black text-white mb-8 tracking-tighter uppercase">
+                    <h2 className="text-3xl md:text-6xl font-black text-white mb-8 tracking-tighter uppercase">
                         VIBE <span className="gold-text">REVIEWS</span>
                     </h2>
                 </div>
@@ -145,17 +145,17 @@ export default function ReviewSection() {
                     {[...REVIEWS, ...REVIEWS].map((review, index) => (
                         <div
                             key={index}
-                            className="w-[400px] flex-shrink-0 glass-premium p-10 rounded-[3rem] border-white/5 relative group/card transition-all duration-500 hover:border-accent/30"
+                            className="w-[280px] md:w-[400px] flex-shrink-0 glass-premium p-6 md:p-10 rounded-[2rem] md:rounded-[3rem] border-white/5 relative group/card transition-all duration-500 hover:border-accent/30"
                         >
                             <Quote className="absolute top-8 right-10 w-12 h-12 text-white/5 group-hover/card:text-accent/10 transition-colors" />
 
-                            <div className="flex items-center gap-6 mb-8 whitespace-normal">
-                                <div className="w-16 h-16 rounded-2xl overflow-hidden border-2 border-white/10 group-hover/card:border-accent transition-colors">
+                            <div className="flex items-center gap-4 md:gap-6 mb-6 md:mb-8 whitespace-normal">
+                                <div className="w-12 h-12 md:w-16 md:h-16 rounded-xl md:rounded-2xl overflow-hidden border-2 border-white/10 group-hover/card:border-accent transition-colors">
                                     <img src={review.image} alt={review.name} className="w-full h-full object-cover" />
                                 </div>
                                 <div className="text-left">
-                                    <h4 className="text-white font-bold tracking-tight text-lg leading-tight">{review.name}</h4>
-                                    <p className="text-accent text-[10px] font-black uppercase tracking-widest mt-1">{review.role}</p>
+                                    <h4 className="text-white font-bold tracking-tight text-base md:text-lg leading-tight">{review.name}</h4>
+                                    <p className="text-accent text-[9px] md:text-[10px] font-black uppercase tracking-widest mt-1">{review.role}</p>
                                 </div>
                             </div>
 

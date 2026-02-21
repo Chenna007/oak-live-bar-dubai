@@ -55,7 +55,7 @@ export default function Hero() {
                     initial={{ opacity: 0, y: 30 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.8, delay: 0.4 }}
-                    className="text-6xl md:text-9xl font-black text-white mb-8 tracking-tighter leading-none"
+                    className="text-[4.5rem] md:text-9xl font-black text-white mb-6 md:mb-8 tracking-tighter leading-[0.9] md:leading-none"
                 >
                     OAK LIVE <br />
                     <span className="gold-text">
@@ -82,13 +82,13 @@ export default function Hero() {
                         href="https://www.google.com/maps/place/Oak+Live+Bar/@25.1144559,55.1971394,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipPZc739S1lN6PqBHjZ0Lmoq5oTY8cKtXmuXQ3Fb!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fp%2FAF1QipPZc739S1lN6PqBHjZ0Lmoq5oTY8cKtXmuXQ3Fb%3Dw137-h195-k-no!7i1414!8i2000!4m16!1m8!3m7!1s0x3e5f6b146315bfa7:0x63f2f6932c5060a2!2sOak+Live+Bar!8m2!3d25.1144979!4d55.1971995!10e9!16s%2Fg%2F11spnqff3p!3m6!1s0x3e5f6b146315bfa7:0x63f2f6932c5060a2!8m2!3d25.1144979!4d55.1971995!10e9!16s%2Fg%2F11spnqff3p?entry=ttu&g_ep=EgoyMDI2MDIxOC4wIKXMDSoASAFQAw%3D%3D"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="w-full sm:w-auto bg-accent hover:bg-white text-black px-12 py-5 rounded-full font-black transition-all duration-500 hover:tracking-widest shadow-2xl shadow-accent/20 text-center uppercase text-[11px] tracking-[0.2em]"
+                        className="w-full sm:w-auto bg-accent hover:bg-white text-black px-12 py-6 md:py-5 rounded-full font-black transition-all duration-500 hover:tracking-widest shadow-2xl shadow-accent/20 text-center uppercase text-[11px] tracking-[0.2em] min-h-[64px] flex items-center justify-center"
                     >
                         Explore Menu
                     </a>
                     <a
                         href="#contact"
-                        className="w-full sm:w-auto glass-premium hover:bg-white/10 text-white px-12 py-5 rounded-full font-black transition-all duration-500 hover:border-accent text-center relative z-20 cursor-pointer border border-white/10 uppercase text-[11px] tracking-[0.2em]"
+                        className="w-full sm:w-auto glass-premium hover:bg-white/10 text-white px-12 py-6 md:py-5 rounded-full font-black transition-all duration-500 hover:border-accent text-center relative z-20 cursor-pointer border border-white/10 uppercase text-[11px] tracking-[0.2em] min-h-[64px] flex items-center justify-center"
                     >
                         Secure Table
                     </a>
